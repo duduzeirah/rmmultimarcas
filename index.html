@@ -1,261 +1,1291 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RM Multimarcas | Moda Masculina</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
-        
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #0a0a0a;
-            color: #ffffff;
-            scroll-behavior: smooth;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RM Multimarcas — Moda Masculina Premium | Varjão-GO</title>
+<meta name="description" content="RM Multimarcas: moda masculina premium em Varjão-GO. Mais de 10 mil peças vendidas. Grifes, camisas de times raras, personalizadas e conjuntos. Frete fixo de R$ 20 para todo o Brasil.">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#b08d4f; --gold-dark:#8f6f35; --gold-soft:#e8dcc3; --gold-pale:#f6efe0;
+  --cream:#fbf8f1; --paper:#fffdf8; --white:#ffffff;
+  --ink:#211c14; --ink-2:#4a4234; --muted:#7d7361; --line:#e7ddc9;
+  --shadow:0 18px 45px rgba(90,68,28,.13); --shadow-sm:0 8px 24px rgba(90,68,28,.10);
+  --radius:20px; --header-h:76px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 44px)}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;line-height:1.12;letter-spacing:.01em}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-dark)}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
 
-        .gradient-border {
-            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-            padding: 3px;
-            border-radius: 50%;
-        }
+/* ---------- Barra superior ---------- */
+.topbar{background:linear-gradient(90deg,#2a2113,#4a3a1c 55%,#2a2113);color:#f3e8cf;font-size:.8rem;font-weight:600;letter-spacing:.04em;text-align:center;padding:9px 16px}
+.topbar strong{color:#e9cf93}
 
-        .hero-bg {
-            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)), url('WhatsApp Image 2026-02-03 at 18.05.20.jpeg');
-            background-size: cover;
-            background-position: center;
-        }
+/* ---------- Header ---------- */
+header{position:sticky;top:0;z-index:60;background:rgba(255,253,248,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.header-in{height:var(--header-h);display:flex;align-items:center;gap:26px}
+.logo{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.logo img{height:52px;width:auto;object-fit:contain}
+.logo-txt{line-height:1.05}
+.logo-txt b{font-family:'Fraunces',Georgia,serif;font-size:1.28rem;letter-spacing:.14em;color:var(--ink)}
+.logo-txt span{display:block;font-size:.62rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-dark)}
+nav.main{display:flex;gap:26px;margin-left:auto}
+nav.main a{font-size:.92rem;font-weight:600;color:var(--ink-2);padding:6px 2px;position:relative}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--gold);transition:width .25s}
+nav.main a:hover{color:var(--ink)} nav.main a:hover::after{width:100%}
+.header-actions{display:flex;align-items:center;gap:10px;margin-left:8px}
+.icon-btn{position:relative;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--white);display:grid;place-items:center;color:var(--ink);transition:.2s}
+.icon-btn:hover{border-color:var(--gold);color:var(--gold-dark);transform:translateY(-1px)}
+.icon-btn svg{width:20px;height:20px}
+.bag-count{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:99px;background:var(--gold);color:#fff;font-size:.7rem;font-weight:800;display:grid;place-items:center;border:2px solid var(--paper)}
+.bag-count[hidden]{display:none}
+.menu-btn{display:none}
+.mobile-nav{display:none;border-top:1px solid var(--line);padding:10px 0 16px}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:11px 4px;font-weight:600;color:var(--ink-2);border-bottom:1px solid #f0e7d3}
+.mobile-nav a:last-child{border-bottom:0}
 
-        .product-card:hover {
-            transform: translateY(-5px);
-            transition: all 0.3s ease;
-        }
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(720px 420px at 88% -10%,#f3e5c3 0%,transparent 62%),
+  radial-gradient(560px 380px at -8% 110%,#f1e6cd 0%,transparent 60%),
+  linear-gradient(180deg,#fdfaf2,#f8f1df)}
+.hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:64px 0 72px}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.1rem);font-weight:600;margin:16px 0 18px}
+.hero h1 em{font-style:italic;color:var(--gold-dark)}
+.hero p.lead{font-size:1.08rem;color:var(--ink-2);max-width:34rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:99px;padding:15px 30px;font-weight:700;font-size:.96rem;border:1px solid transparent;transition:.22s}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+.btn-gold{background:linear-gradient(135deg,#c29e5c,var(--gold) 55%,var(--gold-dark));color:#fff;box-shadow:0 14px 30px rgba(143,111,53,.35)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 18px 36px rgba(143,111,53,.42)}
+.btn-ghost{background:transparent;border-color:#d8c9a4;color:var(--ink)}
+.btn-ghost:hover{border-color:var(--gold);background:var(--white)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;font-size:.88rem;font-weight:600;color:var(--ink-2)}
+.hero-meta span{display:inline-flex;align-items:center;gap:8px}
+.hero-meta svg{width:17px;height:17px;color:var(--gold-dark)}
+.hero-art{position:relative}
+.hero-card{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #eadfc4;background:var(--white)}
+.hero-card img{width:100%;height:560px;object-fit:cover;object-position:top center}
+.hero-badge{position:absolute;left:-18px;bottom:34px;background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow-sm);padding:16px 20px;max-width:250px}
+.hero-badge b{font-family:'Fraunces',Georgia,serif;font-size:1.05rem;display:block}
+.hero-badge span{font-size:.83rem;color:var(--muted)}
+.hero-ring{position:absolute;right:-46px;top:-46px;width:190px;height:190px;border:1px solid #e2d0a6;border-radius:50%;pointer-events:none}
+.hero-ring::after{content:"";position:absolute;inset:22px;border:1px dashed #e8d9b6;border-radius:50%}
 
-        .whatsapp-float {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            background-color: #25d366;
-            color: white;
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size: 30px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-            z-index: 1000;
-            transition: transform 0.3s;
-        }
+/* ---------- Benefícios ---------- */
+.benefits{background:var(--white);border-block:1px solid var(--line)}
+.benefits-in{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:26px 0}
+.benefit{display:flex;gap:14px;align-items:flex-start;padding:8px 16px}
+.benefit + .benefit{border-left:1px solid #f0e7d3}
+.benefit .b-ico{width:46px;height:46px;flex-shrink:0;border-radius:14px;background:var(--gold-pale);color:var(--gold-dark);display:grid;place-items:center}
+.benefit .b-ico svg{width:22px;height:22px}
+.benefit b{display:block;font-size:.95rem}
+.benefit span{font-size:.84rem;color:var(--muted)}
 
-        .whatsapp-float:hover {
-            transform: scale(1.1);
-        }
-    </style>
+/* ---------- Seções ---------- */
+section.block{padding:76px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:36px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:600;margin-top:12px}
+.sec-head p{color:var(--muted);max-width:32rem}
+
+/* ---------- Categorias ---------- */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.cat-card{position:relative;border-radius:var(--radius);overflow:hidden;min-height:250px;border:1px solid var(--line);text-align:left;padding:0;background:var(--white);box-shadow:var(--shadow-sm);transition:.25s;width:100%}
+.cat-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.cat-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center}
+.cat-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 34%,rgba(26,19,8,.78))}
+.cat-info{position:absolute;z-index:2;left:22px;right:22px;bottom:20px;color:#fff}
+.cat-info b{font-family:'Fraunces',Georgia,serif;font-size:1.55rem;display:block}
+.cat-info span{font-size:.88rem;color:#f0e4c8;display:inline-flex;align-items:center;gap:7px}
+.cat-info svg{width:15px;height:15px}
+
+/* ---------- Catálogo ---------- */
+#catalogo{background:linear-gradient(180deg,var(--cream),#f7efdc 55%,var(--cream))}
+.toolbar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:30px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{border:1px solid #dccda9;background:var(--white);color:var(--ink-2);border-radius:99px;padding:10px 20px;font-weight:700;font-size:.9rem;transition:.2s}
+.chip:hover{border-color:var(--gold)}
+.chip.active{background:var(--ink);border-color:var(--ink);color:#f5ead0}
+.search{margin-left:auto;position:relative;flex:1 1 240px;max-width:340px}
+.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
+.search input{width:100%;padding:13px 16px 13px 46px;border-radius:99px;border:1px solid #dccda9;background:var(--white);font:inherit;font-size:.95rem;color:var(--ink)}
+.search input::placeholder{color:#a99a7d}
+.search input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(176,141,79,.22)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-sm);transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#ddcda3}
+.card-media{position:relative;aspect-ratio:4/4.4;overflow:hidden;background:var(--gold-pale)}
+.card-media img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-tag{position:absolute;top:14px;left:14px;background:rgba(255,253,248,.94);color:var(--gold-dark);font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px;border-radius:99px;border:1px solid var(--gold-soft)}
+.card-body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-cat{font-size:.7rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dark)}
+.card h3{font-size:1.22rem;font-weight:600}
+.card-desc{font-size:.9rem;color:var(--muted);flex:1}
+.card-price{font-family:'Fraunces',Georgia,serif;font-size:1.12rem;color:var(--ink);margin-top:4px}
+.card-price small{display:block;font-family:'Inter',sans-serif;font-size:.76rem;color:var(--muted);font-weight:500}
+.sizes{display:flex;gap:7px;margin-top:10px;flex-wrap:wrap}
+.size-btn{min-width:44px;padding:8px 10px;border-radius:10px;border:1px solid #ddd0ae;background:var(--paper);font-weight:700;font-size:.85rem;color:var(--ink-2);transition:.18s}
+.size-btn:hover{border-color:var(--gold)}
+.size-btn.selected{background:var(--gold);border-color:var(--gold);color:#fff}
+.card-actions{display:grid;grid-template-columns:1fr auto;gap:10px;margin-top:14px}
+.btn-add{background:var(--ink);color:#f7ecd2;border:0;border-radius:13px;padding:14px 16px;font-weight:700;font-size:.92rem;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}
+.btn-add:hover{background:#372c1a}
+.btn-add svg{width:17px;height:17px}
+.btn-add.added{background:#2e7d4f;color:#fff}
+.btn-wa{width:50px;border-radius:13px;border:1px solid #bfe3cd;background:#eefaf2;color:#1d9e57;display:grid;place-items:center;transition:.2s}
+.btn-wa:hover{background:#dcf5e6;transform:translateY(-1px)}
+.btn-wa svg{width:22px;height:22px}
+.empty{grid-column:1/-1;text-align:center;padding:64px 20px;background:var(--white);border:1px dashed #dccda9;border-radius:var(--radius);color:var(--muted)}
+.empty b{font-family:'Fraunces',Georgia,serif;font-size:1.3rem;color:var(--ink);display:block;margin-bottom:6px}
+
+/* ---------- Sobre ---------- */
+.about-in{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:center}
+.about-art{position:relative}
+.about-art .main-img{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #eadfc4}
+.about-art .main-img img{width:100%;height:540px;object-fit:cover;object-position:top center}
+.about-stamp{position:absolute;right:-16px;bottom:30px;background:linear-gradient(135deg,#c29e5c,var(--gold-dark));color:#fff;border-radius:20px;padding:18px 22px;box-shadow:var(--shadow);text-align:center}
+.about-stamp b{font-family:'Fraunces',Georgia,serif;font-size:1.7rem;display:block;line-height:1}
+.about-stamp span{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#f6e9cb}
+.about-txt h2{font-size:clamp(2rem,3.8vw,2.9rem);font-weight:600;margin:14px 0 20px}
+.about-txt p{color:var(--ink-2);margin-bottom:16px;font-size:1.02rem}
+.about-txt p strong{color:var(--ink)}
+.about-points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0 30px}
+.about-points div{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.about-points b{display:flex;align-items:center;gap:9px;font-size:.94rem;margin-bottom:4px}
+.about-points b svg{width:18px;height:18px;color:var(--gold-dark);flex-shrink:0}
+.about-points span{font-size:.86rem;color:var(--muted)}
+
+/* ---------- Instagram ---------- */
+.insta{background:linear-gradient(135deg,#2a2113,#4a3a1c 60%,#6b5326);color:#f7ecd2;border-radius:32px;padding:56px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;overflow:hidden;position:relative}
+.insta::after{content:"";position:absolute;right:-70px;top:-70px;width:280px;height:280px;border:1px solid rgba(233,207,147,.35);border-radius:50%}
+.insta::before{content:"";position:absolute;right:-20px;top:-20px;width:180px;height:180px;border:1px dashed rgba(233,207,147,.3);border-radius:50%}
+.insta h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:600;margin:12px 0 14px;color:#fff}
+.insta .eyebrow{color:#e9cf93}.insta .eyebrow::before{background:#e9cf93}
+.insta p{color:#e8dcc0;max-width:30rem}
+.insta-cta{position:relative;z-index:2;text-align:center}
+.insta-cta .handle{font-family:'Fraunces',Georgia,serif;font-size:1.6rem;color:#fff;display:block;margin-bottom:18px}
+.btn-light{background:#f7ecd2;color:#2a2113}
+.btn-light:hover{background:#fff;transform:translateY(-2px)}
+
+/* ---------- Rodapé ---------- */
+footer{background:#1d170d;color:#cfc2a4;margin-top:0}
+.footer-in{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px;padding:64px 0 44px}
+footer .logo-txt b{color:#fff}
+footer p{font-size:.92rem;margin-top:16px;max-width:19rem}
+footer h4{color:#fff;font-size:.8rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin-bottom:18px}
+footer ul{list-style:none;display:grid;gap:11px;font-size:.94rem}
+footer ul a:hover{color:#e9cf93}
+.footer-contact li{display:flex;gap:10px;align-items:flex-start}
+.footer-contact svg{width:18px;height:18px;color:#e9cf93;flex-shrink:0;margin-top:2px}
+.footer-bottom{border-top:1px solid #372d1a;padding:22px 0;font-size:.85rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* ---------- Sacola (drawer) ---------- */
+.overlay{position:fixed;inset:0;background:rgba(29,23,13,.5);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:.3s;z-index:80}
+.overlay.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100dvh;width:min(430px,100vw);background:var(--paper);z-index:90;transform:translateX(105%);transition:transform .35s cubic-bezier(.32,.72,.24,1);display:flex;flex-direction:column;box-shadow:-24px 0 60px rgba(29,23,13,.25)}
+.drawer.open{transform:translateX(0)}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:22px 24px;border-bottom:1px solid var(--line)}
+.drawer-head h3{font-size:1.45rem;font-weight:600}
+.drawer-head span{font-size:.85rem;color:var(--muted);display:block;font-family:'Inter',sans-serif}
+.drawer-items{flex:1;overflow-y:auto;padding:20px 24px;display:flex;flex-direction:column;gap:16px}
+.bag-item{display:grid;grid-template-columns:76px 1fr;gap:15px;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:12px}
+.bag-item img{width:76px;height:92px;object-fit:cover;object-position:top center;border-radius:11px}
+.bag-item b{font-size:.95rem;line-height:1.3;display:block}
+.bag-item .meta{font-size:.82rem;color:var(--muted);margin:3px 0 10px}
+.qty-row{display:flex;align-items:center;gap:12px}
+.qty{display:inline-flex;align-items:center;border:1px solid #ddd0ae;border-radius:99px;overflow:hidden}
+.qty button{width:32px;height:32px;border:0;background:var(--paper);font-size:1.05rem;font-weight:700;color:var(--ink)}
+.qty button:hover{background:var(--gold-pale)}
+.qty output{min-width:26px;text-align:center;font-weight:800;font-size:.92rem}
+.remove-btn{margin-left:auto;border:0;background:none;color:#b04a3a;font-weight:700;font-size:.84rem;display:inline-flex;align-items:center;gap:5px}
+.remove-btn svg{width:15px;height:15px}
+.remove-btn:hover{text-decoration:underline}
+.bag-empty{text-align:center;color:var(--muted);padding:56px 16px}
+.bag-empty svg{width:52px;height:52px;color:var(--gold-soft);margin:0 auto 16px}
+.bag-empty b{font-family:'Fraunces',Georgia,serif;font-size:1.3rem;color:var(--ink);display:block;margin-bottom:6px}
+.drawer-foot{border-top:1px solid var(--line);padding:22px 24px;background:var(--white)}
+.drawer-foot p{font-size:.86rem;color:var(--muted);margin-bottom:16px;text-align:center}
+.btn-checkout{width:100%;background:#1d9e57;color:#fff;border:0;border-radius:15px;padding:17px;font-weight:800;font-size:1rem;display:flex;align-items:center;justify-content:center;gap:10px;transition:.2s;box-shadow:0 14px 28px rgba(29,158,87,.3)}
+.btn-checkout:hover{background:#178a4b;transform:translateY(-1px)}
+.btn-checkout:disabled{background:#cfc6ae;box-shadow:none;cursor:not-allowed;transform:none}
+.btn-checkout svg{width:21px;height:21px}
+.btn-keep{width:100%;background:none;border:0;padding:13px;font-weight:700;color:var(--ink-2)}
+.btn-keep:hover{color:var(--gold-dark)}
+
+/* ---------- WhatsApp flutuante / toast ---------- */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:70;width:60px;height:60px;border-radius:50%;background:#1d9e57;color:#fff;display:grid;place-items:center;box-shadow:0 16px 34px rgba(29,158,87,.42);transition:.22s}
+.wa-float:hover{transform:translateY(-3px) scale(1.04)}
+.wa-float svg{width:30px;height:30px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,90px);z-index:100;background:var(--ink);color:#f7ecd2;padding:14px 24px;border-radius:99px;font-weight:700;font-size:.92rem;box-shadow:var(--shadow);transition:transform .35s cubic-bezier(.32,.72,.24,1);max-width:calc(100vw - 32px);text-align:center}
+.toast.show{transform:translate(-50%,0)}
+
+
+/* ---------- Animações / reveal ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
+.reveal.visible{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hero-badge{animation:floaty 5s ease-in-out infinite}
+@keyframes pulse-wa{0%{box-shadow:0 16px 34px rgba(29,158,87,.42),0 0 0 0 rgba(29,158,87,.45)}70%{box-shadow:0 16px 34px rgba(29,158,87,.42),0 0 0 16px rgba(29,158,87,0)}100%{box-shadow:0 16px 34px rgba(29,158,87,.42),0 0 0 0 rgba(29,158,87,0)}}
+.wa-float{animation:pulse-wa 2.6s infinite}
+
+/* ---------- Hero carrossel + selos ---------- */
+.hero-card{position:relative}
+.hero-slide{position:absolute;inset:0;opacity:0;transition:opacity 1.1s ease}
+.hero-slide.active{opacity:1;position:relative}
+.hero-slide img{width:100%;height:560px;object-fit:cover;object-position:top center}
+.hero-dots{position:absolute;right:18px;bottom:18px;z-index:3;display:flex;gap:8px}
+.hero-dots button{width:10px;height:10px;border-radius:99px;border:0;background:rgba(255,255,255,.65);padding:0;transition:.3s}
+.hero-dots button.active{width:28px;background:var(--gold)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:14px 20px;box-shadow:var(--shadow-sm)}
+.stat b{font-family:'Fraunces',Georgia,serif;font-size:1.55rem;color:var(--gold-dark);display:block;line-height:1.05}
+.stat span{font-size:.8rem;font-weight:600;color:var(--muted)}
+
+/* ---------- Marquee ---------- */
+.marquee{background:var(--ink);color:#f0e2c0;overflow:hidden;padding:14px 0;border-block:1px solid #372d1a}
+.marquee-track{display:flex;gap:0;width:max-content;animation:marquee 30s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{display:inline-flex;align-items:center;gap:26px;padding-right:26px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;white-space:nowrap}
+.marquee-track i{color:var(--gold);font-style:normal}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ---------- Personalizada ---------- */
+.custom-banner{background:linear-gradient(135deg,#241b0e,#4a3a1c 58%,#6b5326);color:#f7ecd2;border-radius:32px;padding:52px;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;overflow:hidden;position:relative}
+.custom-banner h2{color:#fff;font-size:clamp(2rem,3.8vw,2.9rem);font-weight:600;margin:12px 0 16px}
+.custom-banner h2 em{font-style:italic;color:#e9cf93}
+.custom-banner p{color:#e8dcc0;max-width:31rem;margin-bottom:14px}
+.custom-steps{display:grid;gap:10px;margin:22px 0 28px}
+.custom-steps li{list-style:none;display:flex;gap:12px;align-items:center;font-weight:600}
+.custom-steps b{width:30px;height:30px;flex-shrink:0;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font-size:.9rem}
+.custom-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.custom-photos figure{border-radius:20px;overflow:hidden;border:1px solid rgba(233,207,147,.4);box-shadow:var(--shadow)}
+.custom-photos img{width:100%;height:340px;object-fit:cover;transition:transform .6s}
+.custom-photos figure:hover img{transform:scale(1.06)}
+.custom-photos figure:first-child{transform:rotate(-2deg)}
+.custom-photos figure:last-child{transform:rotate(2deg) translateY(18px)}
+
+/* ---------- Vídeos ---------- */
+.videos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.video-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);transition:.25s}
+.video-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.video-card video{width:100%;aspect-ratio:4/4.6;object-fit:cover;background:#14100a;display:block}
+.video-card.wide video{aspect-ratio:16/9}
+.video-info{padding:16px 18px 18px}
+.video-info b{font-family:'Fraunces',Georgia,serif;font-size:1.12rem;display:block}
+.video-info span{font-size:.86rem;color:var(--muted)}
+
+/* ---------- História / proprietário ---------- */
+.owner-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:start}
+.owner-photo{position:relative;border-radius:28px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #eadfc4}
+.owner-photo img{width:100%;height:640px;object-fit:cover;object-position:top center;transition:transform .8s}
+.owner-photo:hover img{transform:scale(1.03)}
+.owner-caption{position:absolute;left:0;right:0;bottom:0;padding:64px 26px 22px;background:linear-gradient(180deg,transparent,rgba(26,19,8,.85));color:#fff}
+.owner-caption b{font-family:'Fraunces',Georgia,serif;font-size:1.5rem;display:block}
+.owner-caption span{color:#f0e4c8;font-size:.92rem}
+.story-txt h2{font-size:clamp(2rem,3.8vw,2.9rem);font-weight:600;margin:14px 0 20px}
+.story-txt p{color:var(--ink-2);margin-bottom:15px;font-size:1.02rem}
+.story-txt p strong{color:var(--ink)}
+.story-sign{font-family:'Fraunces',Georgia,serif;font-size:1.18rem;color:var(--gold-dark);border-left:3px solid var(--gold);padding-left:16px;margin:24px 0}
+.story-photos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:44px}
+.story-photos figure{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--white);box-shadow:var(--shadow-sm)}
+.story-photos img{width:100%;height:320px;object-fit:cover;object-position:top center;transition:transform .6s}
+.story-photos figure:hover img{transform:scale(1.05)}
+.story-photos figcaption{padding:14px 18px;font-size:.88rem;color:var(--muted)}
+.story-photos figcaption b{color:var(--ink);display:block;font-size:.95rem}
+
+/* ---------- Galeria ---------- */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gallery figure{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.gallery img{width:100%;height:300px;object-fit:cover;object-position:top center;transition:transform .6s}
+.gallery figure:hover img{transform:scale(1.08)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 13px;background:linear-gradient(180deg,transparent,rgba(26,19,8,.8));color:#fff;font-weight:700;font-size:.9rem}
+
+@media (max-width:1020px){
+  .videos-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .cats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  .custom-banner{grid-template-columns:1fr;padding:40px 26px}
+  .owner-grid{grid-template-columns:1fr;gap:38px}
+  .owner-photo img{height:480px}
+  .hero-slide img{height:440px}
+}
+@media (max-width:560px){
+  .videos-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .video-info{padding:12px 13px 14px}.video-info b{font-size:.98rem}.video-info span{font-size:.78rem}
+  .gallery{gap:11px}.gallery img{height:210px}
+  .story-photos{grid-template-columns:1fr}
+  .custom-photos img{height:230px}
+  .stat{flex:1;padding:12px 14px}.stat b{font-size:1.3rem}
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width:1020px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .benefits-in{grid-template-columns:repeat(2,1fr);gap:20px 8px}
+  .benefit:nth-child(3){border-left:0}
+  .footer-in{grid-template-columns:1fr 1fr}
+  .insta{padding:44px 36px}
+}
+@media (max-width:860px){
+  :root{--header-h:66px}
+  nav.main{display:none}
+  .menu-btn{display:grid}
+  .header-actions{margin-left:auto}
+  .logo img{height:44px}.logo-txt b{font-size:1.05rem}
+  .hero-in{grid-template-columns:1fr;gap:36px;padding:44px 0 56px}
+  .hero-card img{height:440px}
+  .hero-badge{left:14px;bottom:16px}
+  .cats{grid-template-columns:1fr}
+  .cat-card{min-height:190px}
+  .about-in{grid-template-columns:1fr;gap:40px}
+  .about-art .main-img img{height:430px}
+  .about-stamp{right:14px}
+  .insta{grid-template-columns:1fr;text-align:left;padding:40px 28px}
+  .insta-cta{text-align:left}
+  section.block{padding:56px 0}
+  .search{max-width:none;margin-left:0}
+}
+@media (max-width:560px){
+  .wrap{width:calc(100% - 28px)}
+  .grid{grid-template-columns:repeat(2,1fr);gap:13px}
+  .card-body{padding:14px 13px 16px}
+  .card h3{font-size:1rem}
+  .card-desc{display:none}
+  .card-price{font-size:.98rem}
+  .sizes{gap:5px}.size-btn{min-width:36px;padding:7px 6px;font-size:.8rem}
+  .card-actions{grid-template-columns:1fr}
+  .btn-add{padding:12px 8px;font-size:.85rem}
+  .btn-wa{width:100%;height:42px}
+  .card-tag{font-size:.6rem;padding:5px 9px;top:10px;left:10px}
+  .benefits-in{grid-template-columns:1fr;gap:6px;padding:18px 0}
+  .benefit{border-left:0!important;padding:8px 4px}
+  .about-points{grid-template-columns:1fr}
+  .footer-in{grid-template-columns:1fr;gap:32px;padding:48px 0 36px}
+  .hero-ctas .btn{flex:1;padding:15px 18px}
+  .topbar{font-size:.74rem}
+  .logo-txt{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
 </head>
 <body>
 
-    <!-- WhatsApp Button -->
-    <a href="https://wa.me/5562992954962" class="whatsapp-float" target="_blank">
-        <i class="fab fa-whatsapp"></i>
+<div class="topbar"><strong>+10 mil peças vendidas</strong> &nbsp;•&nbsp; Frete fixo de <strong>R$ 20</strong> para todo o Brasil &nbsp;•&nbsp; Loja física em <strong>Varjão-GO</strong></div>
+
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="#inicio" aria-label="RM Multimarcas — voltar ao início">
+      <img src="img/logo.png" alt="Logo RM Multimarcas">
+      <span class="logo-txt"><b>RM</b><span>Multimarcas</span></span>
     </a>
-
-    <!-- Header -->
-    <header class="py-6 px-4 md:px-10 flex justify-between items-center border-b border-gray-800 sticky top-0 bg-black z-50">
-        <div class="flex items-center gap-3">
-            <img src="img/logo.png" alt="Logo RM Multimarcas" class="w-12 h-12 object-contain">
-            <span class="font-bold text-xl tracking-tighter">RM MULTIMARCAS</span>
-        </div>
-        <nav class="hidden md:flex gap-8 text-sm font-medium">
-            <a href="#inicio" class="hover:text-red-500 transition">Início</a>
-            <a href="#catalogo" class="hover:text-red-500 transition">Catálogo</a>
-            <a href="#sobre" class="hover:text-red-500 transition">Sobre Nós</a>
-            <a href="https://www.instagram.com/rstorem.vj/" target="_blank" class="hover:text-red-500 transition">Instagram</a>
-        </nav>
-        <a href="https://wa.me/5562992954962" class="bg-white text-black px-5 py-2 rounded-full text-sm font-bold hover:bg-gray-200 transition">
-            Comprar Agora
-        </a>
-    </header>
-
-    <!-- Hero Section -->
-    <section id="inicio" class="hero-bg min-h-[70vh] flex flex-col justify-center items-center text-center px-4">
-        <div class="gradient-border mb-6">
-            <img src="img/logo.png" alt="Logo RM" class="w-24 h-24 md:w-32 md:h-32 rounded-full border-4 border-black object-cover">
-        </div>
-        <h1 class="text-4xl md:text-6xl font-bold mb-4">Estilo e Exclusividade</h1>
-        <p class="text-gray-300 text-lg md:text-xl max-w-2xl mb-8">
-            As melhores marcas do mundo agora ao seu alcance. Do Varjão para todo o Brasil.
-        </p>
-        <div class="flex flex-wrap justify-center gap-4">
-            <a href="#catalogo" class="bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-lg font-bold transition flex items-center gap-2">
-                <i class="fas fa-shopping-bag"></i> Ver Catálogo
-            </a>
-            <a href="https://wa.me/5562992954962" class="bg-transparent border border-white hover:bg-white hover:text-black text-white px-8 py-3 rounded-lg font-bold transition">
-                Falar no WhatsApp
-            </a>
-        </div>
-    </section>
-
-    <!-- Stats/Instagram Style -->
-    <div class="bg-zinc-900 py-6 border-y border-gray-800">
-        <div class="container mx-auto px-4 flex justify-around text-center">
-            <div>
-                <span class="block text-2xl font-bold">21</span>
-                <span class="text-gray-400 text-sm uppercase">Posts</span>
-            </div>
-            <div>
-                <span class="block text-2xl font-bold">3.048</span>
-                <span class="text-gray-400 text-sm uppercase">Seguidores</span>
-            </div>
-            <div>
-                <span class="block text-2xl font-bold">960</span>
-                <span class="text-gray-400 text-sm uppercase">Seguindo</span>
-            </div>
-        </div>
+    <nav class="main" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#categorias">Categorias</a>
+      <a href="#videos">Por dentro da loja</a>
+      <a href="#sobre">Nossa história</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="btnSearch" aria-label="Buscar no catálogo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      </button>
+      <button class="icon-btn" id="btnBag" aria-label="Abrir sacola de compras">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8h13l-1.1 12.2a1.8 1.8 0 0 1-1.8 1.6H8.4a1.8 1.8 0 0 1-1.8-1.6L5.5 8Z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg>
+        <span class="bag-count" id="bagCount" hidden>0</span>
+      </button>
+      <button class="icon-btn menu-btn" id="btnMenu" aria-label="Abrir menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
+  </div>
+  <div class="wrap mobile-nav" id="mobileNav">
+    <a href="#inicio">Início</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#categorias">Categorias</a>
+    <a href="#videos">Por dentro da loja</a>
+    <a href="#sobre">Nossa história</a>
+    <a href="https://www.instagram.com/rstorem.vj/" target="_blank" rel="noopener">Instagram @rstorem.vj</a>
+  </div>
+</header>
 
-    <!-- Catálogo de Produtos -->
-    <section id="catalogo" class="py-20 px-4 container mx-auto">
-        <div class="text-center mb-16">
-            <h2 class="text-3xl md:text-4xl font-bold mb-4">Destaques da Semana</h2>
-            <div class="h-1 w-20 bg-red-600 mx-auto"></div>
+<main id="inicio">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Destaque da loja">
+    <div class="wrap hero-in">
+      <div>
+        <span class="eyebrow">Moda masculina premium</span>
+        <h1>Grife, time raro e presença de <em>verdade</em>.</h1>
+        <p class="lead">A RM Multimarcas traz para Varjão-GO o que há de mais exclusivo na moda masculina: marcas de luxo, camisas de times raras e conjuntos selecionados peça a peça. Escolha, monte sua sacola e finalize pelo WhatsApp.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-gold" href="#catalogo">Ver catálogo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="https://wa.me/5562992954962?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20RM%20Multimarcas%20e%20quero%20saber%20mais%20sobre%20as%20pe%C3%A7as." target="_blank" rel="noopener">Falar com a loja</a>
         </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Camisa Brasil Azul -->
-            <div class="product-card bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800">
-                <img src="img/camisaazulro.jpeg" alt="Camisa Brasil Azul Ronaldo" class="w-full h-80 object-cover">
-                <div class="p-6">
-                    <span class="text-xs text-red-500 font-bold uppercase tracking-widest">Esportivo</span>
-                    <h3 class="text-xl font-bold mt-2">Camisa Brasil Retrô - Ronaldo 9</h3>
-                    <p class="text-gray-400 mt-2">Tecido premium, todos os detalhes oficiais.</p>
-                    <a href="https://wa.me/5562992954962?text=Tenho interesse na camisa do Brasil Azul" class="mt-6 block w-full text-center bg-zinc-800 hover:bg-zinc-700 py-3 rounded-lg transition">Pedir no Whats</a>
-                </div>
-            </div>
-
-            <!-- Camisa Prada Preta -->
-            <div class="product-card bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800">
-                <img src="img/pradapreta.jpeg" alt="Camisa Prada Preta" class="w-full h-80 object-cover">
-                <div class="p-6">
-                    <span class="text-xs text-blue-500 font-bold uppercase tracking-widest">Grife</span>
-                    <h3 class="text-xl font-bold mt-2">T-shirt Prada Linea Rossa</h3>
-                    <p class="text-gray-400 mt-2">Corte Slim Fit, algodão egípcio com elastano.</p>
-                    <a href="https://wa.me/5562992954962?text=Tenho interesse na camisa Prada Preta" class="mt-6 block w-full text-center bg-zinc-800 hover:bg-zinc-700 py-3 rounded-lg transition">Pedir no Whats</a>
-                </div>
-            </div>
-
-            <!-- Camisa Santos -->
-            <div class="product-card bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800">
-                <img src="img/10ney.jpeg" alt="Camisa Santos FC" class="w-full h-80 object-cover">
-                <div class="p-6">
-                    <span class="text-xs text-gray-400 font-bold uppercase tracking-widest">Clássicos</span>
-                    <h3 class="text-xl font-bold mt-2">Camisa Santos FC - Neymar Jr</h3>
-                    <p class="text-gray-400 mt-2">Edição especial com patch exclusivo.</p>
-                    <a href="https://wa.me/5562992954962?text=Tenho interesse na camisa do Santos" class="mt-6 block w-full text-center bg-zinc-800 hover:bg-zinc-700 py-3 rounded-lg transition">Pedir no Whats</a>
-                </div>
-            </div>
-
-            <!-- Galeria Adicional -->
-            <div class="product-card bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800">
-                <img src="img/balman.jpeg" class="w-full h-80 object-cover">
-                <div class="p-6">
-                    <h3 class="text-xl font-bold mt-2">Variedade Amiri & LV</h3>
-                    <p class="text-gray-400 mt-2">As marcas mais desejadas do momento.</p>
-                    <a href="https://wa.me/5562992954962" class="mt-6 block w-full text-center bg-zinc-800 hover:bg-zinc-700 py-3 rounded-lg transition">Consultar Cores</a>
-                </div>
-            </div>
-
-            <div class="product-card bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800">
-                <img src="img/romario11br.jpeg" alt="Brasil Amarela Romario" class="w-full h-80 object-cover">
-                <div class="p-6">
-                    <h3 class="text-xl font-bold mt-2">Brasil Copa 94 - Romário</h3>
-                    <p class="text-gray-400 mt-2">O manto do Tetra com qualidade impecável.</p>
-                    <a href="https://wa.me/5562992954962" class="mt-6 block w-full text-center bg-zinc-800 hover:bg-zinc-700 py-3 rounded-lg transition">Garantir a Minha</a>
-                </div>
-            </div>
-
-            <div class="product-card bg-zinc-900 rounded-2xl overflow-hidden border border-zinc-800">
-                <img src="img/lvbrancanocorpo.jpeg" alt="Jeans e Louis Vuitton" class="w-full h-80 object-cover">
-                <div class="p-6">
-                    <h3 class="text-xl font-bold mt-2">Conjuntos & Jeans</h3>
-                    <p class="text-gray-400 mt-2">O outfit completo para o seu final de semana.</p>
-                    <a href="https://wa.me/5562992954962" class="mt-6 block w-full text-center bg-zinc-800 hover:bg-zinc-700 py-3 rounded-lg transition">Ver Mais Modelos</a>
-                </div>
-            </div>
+        <div class="hero-stats">
+          <div class="stat"><b><span class="counter" data-target="10" data-prefix="+" data-suffix=" mil">+0</span></b><span>peças vendidas</span></div>
+          <div class="stat"><b>R$ 20</b><span>frete fixo p/ todo o Brasil</span></div>
+          <div class="stat"><b>Varjão-GO</b><span>loja física + envios</span></div>
         </div>
-    </section>
-
-    <!-- Seção Sobre -->
-    <section id="sobre" class="py-20 bg-zinc-950">
-        <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
-            <div class="relative">
-                <img src="img/lvbrancanocorpo.jpeg" alt="Rodrigo Moreira RM Multimarcas" class="rounded-2xl shadow-2xl grayscale hover:grayscale-0 transition duration-500">
-                <div class="absolute -bottom-6 -right-6 bg-red-600 p-6 rounded-xl hidden md:block">
-                    <p class="text-2xl font-bold">Desde 2025</p>
-                    <p class="text-sm">Referência em Qualidade</p>
-                </div>
-            </div>
-            <div>
-                <h2 class="text-4xl font-bold mb-6">Nossa História</h2>
-                <p class="text-gray-400 text-lg mb-6 leading-relaxed">
-                    Fundada em 2025 por <strong class="text-white">Rodrigo Moreira</strong>, a RM Multimarcas nasceu do desejo de trazer o que há de mais exclusivo na moda masculina para a região do Varjão-GO.
-                </p>
-                <p class="text-gray-400 text-lg mb-8 leading-relaxed">
-                    Trabalhamos com marcas de luxo e as camisas de times mais raras do mercado. Nosso compromisso é com a qualidade do tecido e o atendimento personalizado que você só encontra aqui. Enviamos para todo o Brasil com segurança e agilidade.
-                </p>
-                <ul class="space-y-4">
-                    <li class="flex items-center gap-3">
-                        <i class="fas fa-check-circle text-red-600 text-xl"></i>
-                        <span>Loja Física em Varjão-GO</span>
-                    </li>
-                    <li class="flex items-center gap-3">
-                        <i class="fas fa-truck text-red-600 text-xl"></i>
-                        <span>Envios rápidos para todo o Brasil</span>
-                    </li>
-                    <li class="flex items-center gap-3">
-                        <i class="fab fa-whatsapp text-red-600 text-xl"></i>
-                        <span>Atendimento VIP via WhatsApp</span>
-                    </li>
-                </ul>
-            </div>
+        <div class="hero-meta">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="19" r="1.8"/><circle cx="17.5" cy="19" r="1.8"/></svg>Frete fixo de R$ 20 para todo o Brasil</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.8"/></svg>Loja física em Varjão-GO</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3Z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>Peças selecionadas</span>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-black py-12 px-4 border-t border-gray-900">
-        <div class="container mx-auto grid md:grid-cols-3 gap-10">
-            <div>
-                <img src="img/logo.png" alt="Logo RM" class="w-16 h-16 mb-4">
-                <p class="text-gray-500 max-w-xs">
-                    Elevando o nível do seu guarda-roupa com as melhores multimarcas do mercado.
-                </p>
-            </div>
-            <div>
-                <h4 class="font-bold mb-4 uppercase tracking-widest text-sm">Links Rápidos</h4>
-                <ul class="text-gray-500 space-y-2">
-                    <li><a href="#inicio" class="hover:text-white">Início</a></li>
-                    <li><a href="#catalogo" class="hover:text-white">Produtos</a></li>
-                    <li><a href="#sobre" class="hover:text-white">Sobre</a></li>
-                    <li><a href="https://www.instagram.com/rstorem.vj/" target="_blank" class="hover:text-white">Instagram</a></li>
-                </ul>
-            </div>
-            <div>
-                <h4 class="font-bold mb-4 uppercase tracking-widest text-sm">Contato</h4>
-                <p class="text-gray-500 mb-2">Varjão - Goiás</p>
-                <p class="text-gray-500 mb-4">(62) 99295-4962</p>
-                <div class="flex gap-4">
-                    <a href="https://www.instagram.com/rstorem.vj/" class="text-2xl hover:text-red-500 transition"><i class="fab fa-instagram"></i></a>
-                    <a href="https://wa.me/5562992954962" class="text-2xl hover:text-green-500 transition"><i class="fab fa-whatsapp"></i></a>
-                </div>
-            </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-ring" aria-hidden="true"></div>
+        <div class="hero-card" id="heroCarousel" aria-label="Fotos em destaque da loja">
+          <div class="hero-slide active"><img src="img/proprietario-pacotes.jpg" alt="Rodrigo Moreira, proprietário da RM Multimarcas, com pacotes de pedidos na loja"></div>
+          <div class="hero-slide"><img src="img/conjunto-diesel-preto.jpg" alt="Conjunto preto Diesel em destaque na RM Multimarcas"></div>
+          <div class="hero-slide"><img src="img/proprietario-loja.jpg" alt="Rodrigo Moreira na loja física da RM Multimarcas, entre araras e sacolas de pedidos"></div>
+          <div class="hero-slide"><img src="img/camiseta-amiri-branca.jpg" alt="Camiseta branca Amiri em destaque na RM Multimarcas"></div>
+          <div class="hero-dots" role="group" aria-label="Trocar foto em destaque"></div>
         </div>
-        <div class="mt-12 pt-8 border-t border-gray-900 text-center text-gray-600 text-xs">
-            © 2026 RM Multimarcas - Todos os direitos reservados. Criado por Rodrigo Moreira.
+        <div class="hero-badge">
+          <b>+10 mil peças vendidas</b>
+          <span>Frete fixo de R$ 20 para todo o Brasil. Atendimento direto com a loja.</span>
         </div>
-    </footer>
+      </div>
+    </div>
+  </section>
 
+  <!-- BENEFÍCIOS -->
+  <section class="benefits" aria-label="Vantagens da loja">
+    <div class="wrap benefits-in">
+      <div class="benefit">
+        <span class="b-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="19" r="1.8"/><circle cx="17.5" cy="19" r="1.8"/></svg></span>
+        <div><b>Frete fixo de R$ 20</b><span>Para todo o Brasil, sem surpresa</span></div>
+      </div>
+      <div class="benefit">
+        <span class="b-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg></span>
+        <div><b>Atendimento no WhatsApp</b><span>Personalizado, direto com a loja</span></div>
+      </div>
+      <div class="benefit">
+        <span class="b-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 5.5 4h13L20 10.5M4 10.5V20h16v-9.5M4 10.5a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0M9.5 20v-5h5v5"/></svg></span>
+        <div><b>Loja física</b><span>Venha conhecer em Varjão-GO</span></div>
+      </div>
+      <div class="benefit">
+        <span class="b-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9a8 8 0 0 1 14-3.6L20 7M20 15a8 8 0 0 1-14 3.6L4 17"/><path d="M20 3v4h-4M4 21v-4h4"/></svg></span>
+        <div><b>+10 mil peças vendidas</b><span>Confiança de quem já comprou</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track"><div style="display:flex"><span>+10 mil peças vendidas <i>◆</i></span><span>Frete fixo R$ 20 p/ todo o Brasil <i>◆</i></span><span>Grifes selecionadas <i>◆</i></span><span>Camisas de times raras <i>◆</i></span><span>Camisa personalizada com nome e número <i>◆</i></span><span>Loja física em Varjão-GO <i>◆</i></span><span>Atendimento no WhatsApp <i>◆</i></span></div><div style="display:flex"><span>+10 mil peças vendidas <i>◆</i></span><span>Frete fixo R$ 20 p/ todo o Brasil <i>◆</i></span><span>Grifes selecionadas <i>◆</i></span><span>Camisas de times raras <i>◆</i></span><span>Camisa personalizada com nome e número <i>◆</i></span><span>Loja física em Varjão-GO <i>◆</i></span><span>Atendimento no WhatsApp <i>◆</i></span></div></div></div>
+
+  <!-- CATEGORIAS -->
+  <section class="block" id="categorias" aria-label="Categorias da loja">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Navegue pela loja</span>
+          <h2>Categorias</h2>
+        </div>
+        <p>Toque numa categoria para ver só as peças dela no catálogo.</p>
+      </div>
+      <div class="cats">
+        <button class="cat-card" type="button" data-filter-cat="Grife" aria-label="Ver peças de grife no catálogo">
+          <img src="img/pradapreta.jpeg" alt="T-shirt preta de grife Prada Linea Rossa">
+          <span class="cat-info"><b>Grife</b><span>Marcas de luxo selecionadas
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></span>
+        </button>
+        <button class="cat-card" type="button" data-filter-cat="Times" aria-label="Ver camisas de times no catálogo">
+          <img src="img/romario11br.jpeg" alt="Camisa do Brasil Copa 94 Romário 11">
+          <span class="cat-info"><b>Times</b><span>Camisas raras e retrô
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></span>
+        </button>
+        <button class="cat-card" type="button" data-filter-cat="Conjuntos" aria-label="Ver conjuntos no catálogo">
+          <img src="img/conjunto-ea7-preto.jpg" alt="Conjunto preto EA7 Emporio Armani">
+          <span class="cat-info"><b>Conjuntos</b><span>Look completo, pronto pra sair
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></span>
+        </button>
+        <button class="cat-card" type="button" data-filter-cat="Íntimo e Acessórios" aria-label="Ver íntimo e acessórios no catálogo">
+          <img src="img/oculos-sol.jpg" alt="Óculos de sol de grife em vários modelos">
+          <span class="cat-info"><b>Íntimo e Acessórios</b><span>Boxer, óculos e chinelos
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO -->
+  <section class="block" id="catalogo" aria-label="Catálogo de produtos" style="padding-top:20px">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Catálogo</span>
+          <h2>Peças em destaque</h2>
+        </div>
+        <p>Escolha o tamanho, adicione à sacola e finalize pelo WhatsApp. Preço e disponibilidade confirmados direto com a loja.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria">
+          <button class="chip active" type="button" data-cat="Todas">Todas</button>
+          <button class="chip" type="button" data-cat="Grife">Grife</button>
+          <button class="chip" type="button" data-cat="Times">Times</button>
+          <button class="chip" type="button" data-cat="Conjuntos">Conjuntos</button>
+          <button class="chip" type="button" data-cat="Íntimo e Acessórios">Íntimo e Acessórios</button>
+        </div>
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+          <input type="search" id="searchInput" placeholder="Buscar peça… ex.: Neymar, Prada" aria-label="Buscar peça pelo nome">
+        </div>
+      </div>
+
+      <div class="grid" id="productGrid" aria-live="polite"></div>
+    </div>
+  </section>
+
+
+  <!-- PERSONALIZADA -->
+  <section class="block" id="personalizada" aria-label="Camisa de time personalizada" style="padding-top:10px">
+    <div class="wrap">
+      <div class="custom-banner reveal">
+        <div>
+          <span class="eyebrow" style="color:#e9cf93">Serviço da casa</span>
+          <h2>Camisa de time <em>personalizada</em> com seu nome e número.</h2>
+          <p>Do Palmeiras ao seu time do coração: a gente monta a camisa do seu jeito, com nome e número nas costas, do tamanho que você usa.</p>
+          <ul class="custom-steps">
+            <li><b>1</b> Chama no WhatsApp e diz o time</li>
+            <li><b>2</b> Passa nome, número e tamanho</li>
+            <li><b>3</b> A gente produz e envia — frete fixo de R$ 20</li>
+          </ul>
+          <a class="btn btn-gold" href="https://wa.me/5562992954962?text=Ol%C3%A1%2C%20RM%20Multimarcas!%20Quero%20uma%20camisa%20de%20time%20personalizada%20com%20nome%20e%20n%C3%BAmero." target="_blank" rel="noopener">Pedir minha personalizada</a>
+        </div>
+        <div class="custom-photos">
+          <figure><img src="img/camisa-personalizada-palmeiras.jpg" alt="Camisa branca do Palmeiras personalizada com nome Matheus e número 10" loading="lazy"></figure>
+          <figure><img src="img/camisa-personalizada-vermelha.jpg" alt="Camisa vermelha personalizada com nome Daviziim e número 10" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VÍDEOS -->
+  <section class="block" id="videos" aria-label="Vídeos da loja" style="padding-top:10px">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Por dentro da loja</span>
+          <h2>Veja a RM de perto</h2>
+        </div>
+        <p>Bastidores, envios e as peças chegando. Aperte o play e sinta a loja.</p>
+      </div>
+      <div class="videos-grid">
+        <article class="video-card wide reveal">
+          <video src="videos/bastidores-loja.mp4" poster="videos/bastidores-loja.jpg" controls preload="none" playsinline aria-label="Vídeo dos bastidores da loja"></video>
+          <div class="video-info"><b>Bastidores da loja</b><span>Araras cheias e novidade toda semana</span></div>
+        </article>
+        <article class="video-card reveal d1">
+          <video src="videos/envios-pacotes.mp4" poster="videos/envios-pacotes.jpg" controls preload="none" playsinline aria-label="Vídeo dos pacotes de pedidos prontos para envio"></video>
+          <div class="video-info"><b>Pedidos saindo</b><span>Frete fixo de R$ 20 p/ todo o Brasil</span></div>
+        </article>
+        <article class="video-card reveal d2">
+          <video src="videos/camisetas-grife.mp4" poster="videos/camisetas-grife.jpg" controls preload="none" playsinline aria-label="Vídeo de camisetas de grife"></video>
+          <div class="video-info"><b>Camisetas de grife</b><span>Seleção nova na arara</span></div>
+        </article>
+        <article class="video-card reveal">
+          <video src="videos/camisa-personalizada-palmeiras.mp4" poster="videos/camisa-personalizada-palmeiras.jpg" controls preload="none" playsinline aria-label="Vídeo de camisa personalizada do Palmeiras"></video>
+          <div class="video-info"><b>Personalizada pronta</b><span>Nome e número do seu jeito</span></div>
+        </article>
+        <article class="video-card reveal d1">
+          <video src="videos/oculos.mp4" poster="videos/oculos.jpg" controls preload="none" playsinline aria-label="Vídeo de óculos de sol"></video>
+          <div class="video-info"><b>Óculos de sol</b><span>Modelos pra completar o look</span></div>
+        </article>
+        <article class="video-card reveal d2">
+          <video src="videos/camisa-personalizada-vermelha.mp4" poster="videos/camisa-personalizada-vermelha.jpg" controls preload="none" playsinline aria-label="Vídeo de camisa vermelha personalizada"></video>
+          <div class="video-info"><b>Outra personalizada</b><span>Cliente escolheu, a gente fez</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="block" id="sobre" aria-label="Nossa história — RM Multimarcas" style="padding-top:10px">
+    <div class="wrap">
+      <div class="owner-grid">
+        <figure class="owner-photo reveal">
+          <img src="img/proprietario-avo.jpg" alt="Rodrigo Moreira, proprietário da RM Multimarcas, abraçado com sua avó dentro da loja" loading="lazy">
+          <figcaption class="owner-caption">
+            <b>Rodrigo e sua avó</b>
+            <span>O apoio especial por trás do sonho que virou a RM Multimarcas.</span>
+          </figcaption>
+        </figure>
+        <div class="story-txt reveal d1">
+          <span class="eyebrow">Nossa história</span>
+          <h2>Uma história que está só começando.</h2>
+          <p>A <strong>RM Multimarcas</strong> nasceu em <strong>setembro de 2025</strong>, com um sonho, muita fé em Deus e o apoio especial da minha avó.</p>
+          <p>Tudo começou de uma maneira simples: no meu próprio quarto, com as peças organizadas em cima da cama e até na tábua de passar roupa. O que muitos poderiam enxergar como pouco, para mim era o começo de um grande sonho.</p>
+          <p>Com muito trabalho, dedicação e, principalmente, com o carinho e a confiança dos nossos clientes, aquele pequeno começo foi ganhando forma. Hoje, graças a Deus, já temos nossa loja física e seguimos dando novos passos.</p>
+          <p>Ainda estamos no começo, mas temos uma linda história para escrever.</p>
+          <p>A RM Multimarcas não é apenas uma loja, é um propósito, um sonho construído com fé, coragem e muito trabalho.</p>
+          <p>Seguimos firmes, buscando sempre novidades, qualidade e boas experiências para nossos clientes de Varjão e toda a região.</p>
+          <p class="story-sign">RM Multimarcas — Estilo, qualidade e confiança. Uma história que está só começando!</p>
+          <div class="hero-stats" style="margin-top:6px">
+            <div class="stat"><b><span class="counter" data-target="10" data-prefix="+" data-suffix=" mil">+0</span></b><span>peças vendidas</span></div>
+            <div class="stat"><b>R$ 20</b><span>frete fixo p/ todo o Brasil</span></div>
+            <div class="stat"><b>2025</b><span>desde setembro</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="story-photos">
+        <figure class="reveal">
+          <img src="img/proprietario-loja.jpg" alt="Rodrigo Moreira sentado na loja física da RM Multimarcas com sacolas de pedidos" loading="lazy">
+          <figcaption><b>Conheça o proprietário</b>Rodrigo Moreira, fundador da RM, na loja física em Varjão-GO.</figcaption>
+        </figure>
+        <figure class="reveal d1">
+          <img src="img/homenagem-camara.jpg" alt="Rodrigo Moreira recebendo homenagem na Câmara Municipal" loading="lazy">
+          <figcaption><b>Reconhecimento na cidade</b>Homenagem recebida na Câmara — confiança construída com trabalho.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="block" id="galeria" aria-label="Galeria da loja" style="padding-top:10px">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Galeria</span>
+          <h2>A loja por dentro</h2>
+        </div>
+        <p>Araras cheias, pedidos separados e o dia a dia de quem veste Varjão e região.</p>
+      </div>
+      <div class="gallery">
+        <figure class="reveal"><img src="img/proprietario-separando-pedidos.jpg" alt="Rodrigo separando peças e pedidos no chão da loja" loading="lazy"><figcaption>Separando os pedidos</figcaption></figure>
+        <figure class="reveal d1"><img src="img/proprietario-pacotes.jpg" alt="Rodrigo com pacotes prontos para envio" loading="lazy"><figcaption>Envios para todo o Brasil</figcaption></figure>
+        <figure class="reveal d2"><img src="img/proprietario-rua-sacolao.jpg" alt="Rodrigo na rua carregando sacola de peças no começo da loja" loading="lazy"><figcaption>Do começo, na raça</figcaption></figure>
+        <figure class="reveal d3"><img src="img/conjunto-armani-preto.jpg" alt="Conjunto preto Emporio Armani na loja" loading="lazy"><figcaption>Provador da RM</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section class="block" aria-label="Instagram da loja" style="padding-top:0">
+    <div class="wrap">
+      <div class="insta">
+        <div>
+          <span class="eyebrow">Novidades toda semana</span>
+          <h2>As peças novas chegam primeiro no Instagram.</h2>
+          <p>Segue a loja pra ver os lançamentos, os provadores e as camisas raras assim que entrarem — as melhores somem rápido.</p>
+        </div>
+        <div class="insta-cta">
+          <span class="handle">@rstorem.vj</span>
+          <a class="btn btn-light" href="https://www.instagram.com/rstorem.vj/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>
+            Seguir no Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-in">
+    <div>
+      <a class="logo" href="#inicio" aria-label="RM Multimarcas — voltar ao início">
+        <img src="img/logo.png" alt="Logo RM Multimarcas">
+        <span class="logo-txt"><b>RM</b><span>Multimarcas</span></span>
+      </a>
+      <p>Moda masculina premium em Varjão-GO: grifes, camisas de times raras e conjuntos selecionados. Mais de 10 mil peças vendidas e frete fixo de R$ 20 para todo o Brasil.</p>
+    </div>
+    <nav aria-label="Navegação do rodapé">
+      <h4>Loja</h4>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#categorias">Categorias</a></li>
+        <li><a href="#videos">Por dentro da loja</a></li>
+        <li><a href="#sobre">Nossa história</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Categorias do rodapé">
+      <h4>Categorias</h4>
+      <ul>
+        <li><a href="#catalogo" data-filter-cat="Grife">Grife</a></li>
+        <li><a href="#catalogo" data-filter-cat="Times">Times</a></li>
+        <li><a href="#catalogo" data-filter-cat="Conjuntos">Conjuntos</a></li>
+        <li><a href="#catalogo" data-filter-cat="Íntimo e Acessórios">Íntimo e Acessórios</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h4>Contato</h4>
+      <ul class="footer-contact">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.8"/></svg>
+          <span>Loja física em Varjão-GO<br>Frete fixo de R$ 20 p/ todo o Brasil</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35ZM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 1 1 8.38 4.63Zm0-21.62A11.8 11.8 0 0 0 2.1 17.9L.66 23.2l5.43-1.42a11.82 11.82 0 0 0 5.96 1.52h.01A11.8 11.8 0 1 0 12.05.18Z"/></svg>
+          <a href="https://wa.me/5562992954962?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20RM%20Multimarcas." target="_blank" rel="noopener">WhatsApp da loja<br>(62) 99295-4962</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>
+          <a href="https://www.instagram.com/rstorem.vj/" target="_blank" rel="noopener">Instagram<br>@rstorem.vj</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© <span id="year"></span> RM Multimarcas — Varjão-GO. Todos os direitos reservados.</span>
+    <span>Estilo, qualidade e confiança — desde setembro de 2025.</span>
+  </div>
+</footer>
+
+<!-- Sacola -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Sacola de compras" aria-hidden="true">
+  <div class="drawer-head">
+    <div>
+      <h3>Sua sacola</h3>
+      <span id="drawerSub">Nenhum item ainda</span>
+    </div>
+    <button class="icon-btn" id="btnCloseDrawer" aria-label="Fechar sacola">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="drawer-items" id="drawerItems"></div>
+  <div class="drawer-foot">
+    <p>Preço e disponibilidade confirmados no WhatsApp. Frete fixo de R$ 20 para todo o Brasil.</p>
+    <button class="btn-checkout" id="btnCheckout" disabled>
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35ZM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 1 1 8.38 4.63Zm0-21.62A11.8 11.8 0 0 0 2.1 17.9L.66 23.2l5.43-1.42a11.82 11.82 0 0 0 5.96 1.52h.01A11.8 11.8 0 1 0 12.05.18Z"/></svg>
+      Finalizar pelo WhatsApp
+    </button>
+    <button class="btn-keep" id="btnKeepShopping">Continuar comprando</button>
+  </div>
+</aside>
+
+<a class="wa-float" href="https://wa.me/5562992954962?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20RM%20Multimarcas%20e%20quero%20atendimento." target="_blank" rel="noopener" aria-label="Falar com a RM Multimarcas no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35ZM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 1 1 8.38 4.63Zm0-21.62A11.8 11.8 0 0 0 2.1 17.9L.66 23.2l5.43-1.42a11.82 11.82 0 0 0 5.96 1.52h.01A11.8 11.8 0 1 0 12.05.18Z"/></svg>
+</a>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ============================================================
+   CATÁLOGO — para editar a loja, mexa só nesta lista.
+   preco: null  -> mostra "Consultar preço" (pedido no WhatsApp)
+   preco: 199.9 -> mostra o valor formatado em R$
+   ============================================================ */
+const WHATSAPP = "5562992954962";
+
+const PRODUTOS = [
+  {
+    id: "camisa-brasil-retro-ronaldo-9",
+    nome: "Camisa Brasil Retrô Ronaldo 9",
+    categoria: "Times",
+    descricao: "A azul histórica do Fenômeno. Peça rara pra quem coleciona e pra quem veste história.",
+    imagem: "img/camisaazulro.jpeg",
+    alt: "Camisa azul retrô da Seleção Brasileira número 9, Ronaldo",
+    preco: null,
+    tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "tshirt-prada-linea-rossa",
+    nome: "T-shirt Prada Linea Rossa",
+    categoria: "Grife",
+    descricao: "Preta, minimalista e com presença. O básico de luxo que combina com tudo.",
+    imagem: "img/pradapreta.jpeg",
+    alt: "T-shirt preta Prada Linea Rossa",
+    preco: null,
+    tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "camisa-santos-neymar-jr",
+    nome: "Camisa Santos FC Neymar Jr",
+    categoria: "Times",
+    descricao: "O manto do Peixe na era Neymar. Clássica, rara e com muita história.",
+    imagem: "img/10ney.jpeg",
+    alt: "Camisa do Santos FC número 10, Neymar Jr",
+    preco: null,
+    tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "tshirt-balmain",
+    nome: "T-shirt Balmain",
+    categoria: "Grife",
+    descricao: "Assinatura parisiense no peito e caimento impecável. Grife de verdade.",
+    imagem: "img/balman.jpeg",
+    alt: "T-shirt Balmain",
+    preco: null,
+    tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "camisa-brasil-copa94-romario",
+    nome: "Camisa Brasil Copa 94 Romário",
+    categoria: "Times",
+    descricao: "A amarelinha do tetra, número 11 do Baixinho. Item de colecionador.",
+    imagem: "img/romario11br.jpeg",
+    alt: "Camisa amarela da Seleção Brasileira Copa 94 número 11, Romário",
+    preco: null,
+    tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "conjunto-lv-jeans",
+    nome: "Conjunto LV + Jeans",
+    categoria: "Conjuntos",
+    descricao: "Look completo montado pela casa: peça de grife com jeans no caimento certo.",
+    imagem: "img/lvbrancanocorpo.jpeg",
+    alt: "Conjunto branco Louis Vuitton com calça jeans",
+    preco: null,
+    tamanhos: ["P", "M", "G", "GG"]
+  }
+  ,{
+    id: "conjunto-diesel-preto", nome: "Conjunto Diesel Preto", categoria: "Conjuntos",
+    descricao: "Camiseta e bermuda Diesel combinando. Presença forte, look pronto.",
+    imagem: "img/conjunto-diesel-preto.jpg", alt: "Conjunto preto Diesel camiseta e bermuda",
+    preco: null, tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "conjunto-ea7-preto", nome: "Conjunto EA7 Emporio Armani Preto", categoria: "Conjuntos",
+    descricao: "Conjunto EA7 preto, minimalista e premium, do treino ao rolê.",
+    imagem: "img/conjunto-ea7-preto.jpg", alt: "Conjunto preto EA7 Emporio Armani",
+    preco: null, tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "camiseta-amiri-branca", nome: "Camiseta Amiri Branca", categoria: "Grife",
+    descricao: "Amiri com estampa vermelha em destaque. Grife que chama atenção.",
+    imagem: "img/camiseta-amiri-branca.jpg", alt: "Camiseta branca Amiri com logo vermelho",
+    preco: null, tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "camiseta-ax-branca", nome: "Camiseta Armani Exchange Branca", categoria: "Grife",
+    descricao: "A|X branca com gola contrastante: limpa, elegante e versátil.",
+    imagem: "img/camiseta-ax-branca.jpg", alt: "Camiseta branca Armani Exchange",
+    preco: null, tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "conjunto-diesel-branco-vermelho", nome: "Conjunto Diesel Branco e Vermelho", categoria: "Conjuntos",
+    descricao: "Diesel branco com vermelho pra quem gosta de chegar chegando.",
+    imagem: "img/conjunto-diesel-branco.jpg", alt: "Conjunto Diesel branco e vermelho",
+    preco: null, tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "conjunto-armani-preto", nome: "Conjunto Emporio Armani Preto", categoria: "Conjuntos",
+    descricao: "Águia Armani no peito e bermuda combinando. Clássico premium.",
+    imagem: "img/conjunto-armani-preto.jpg", alt: "Conjunto preto Emporio Armani",
+    preco: null, tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "camiseta-ea7-vermelha", nome: "Camiseta EA7 Vermelha", categoria: "Grife",
+    descricao: "EA7 vermelha vibrante, perfeita com bermuda jeans.",
+    imagem: "img/camiseta-ea7-vermelha.jpg", alt: "Camiseta vermelha EA7 Emporio Armani",
+    preco: null, tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "camiseta-ea7-branca-faixa", nome: "Camiseta EA7 Branca Faixa Verde e Vermelha", categoria: "Grife",
+    descricao: "EA7 branca com faixa tricolor no peito. Diferente de tudo na arara.",
+    imagem: "img/camiseta-ea7-branca.jpg", alt: "Camiseta branca EA7 com faixa verde e vermelha",
+    preco: null, tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "camiseta-lv-verde", nome: "Camiseta Louis Vuitton Verde", categoria: "Grife",
+    descricao: "Verde com bolso monograma LV. Peça de grife com personalidade.",
+    imagem: "img/camiseta-lv-verde.jpg", alt: "Camiseta verde Louis Vuitton com bolso monograma",
+    preco: null, tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "camisa-personalizada-palmeiras", nome: "Camisa Personalizada Palmeiras", categoria: "Times",
+    descricao: "Personalizamos com seu nome e número nas costas. Peça a sua no WhatsApp.",
+    imagem: "img/camisa-personalizada-palmeiras.jpg", alt: "Camisa do Palmeiras personalizada com nome e número 10",
+    preco: null, tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "camisa-personalizada-vermelha", nome: "Camisa Personalizada Vermelha", categoria: "Times",
+    descricao: "Seu time, seu nome, seu número. Personalização feita pela RM.",
+    imagem: "img/camisa-personalizada-vermelha.jpg", alt: "Camisa vermelha personalizada com nome e número 10",
+    preco: null, tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "camisas-polo-grife", nome: "Camisas Polo de Grife", categoria: "Grife",
+    descricao: "Polos Boss e Tommy em várias cores. Consulte as cores disponíveis.",
+    imagem: "img/camisas-polo.jpg", alt: "Camisas polo de grife em várias cores",
+    preco: null, tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "calcas-jeans-premium", nome: "Calças Jeans Premium", categoria: "Grife",
+    descricao: "Jeans Diesel e grifes com lavagens modernas e caimento certo.",
+    imagem: "img/calcas-jeans.jpg", alt: "Calças jeans premium dobradas",
+    preco: null, tamanhos: ["38", "40", "42", "44", "46"]
+  },
+  {
+    id: "bermudas-grife", nome: "Bermudas de Grife", categoria: "Conjuntos",
+    descricao: "Bermudas EA7, Balmain e listradas pra montar o look de verão.",
+    imagem: "img/bermudas-grife.jpg", alt: "Bermudas de grife EA7 e Balmain",
+    preco: null, tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "cuecas-boxer", nome: "Cuecas Boxer de Grife", categoria: "Íntimo e Acessórios",
+    descricao: "Boxer Polo Wear, Boss, Tommy e mais. Kit com várias cores.",
+    imagem: "img/cuecas-boxer.jpg", alt: "Cuecas boxer de várias marcas",
+    preco: null, tamanhos: ["P", "M", "G", "GG"]
+  },
+  {
+    id: "oculos-sol-grife", nome: "Óculos de Sol de Grife", categoria: "Íntimo e Acessórios",
+    descricao: "Modelos esportivos e clássicos pra completar o visual.",
+    imagem: "img/oculos-sol.jpg", alt: "Óculos de sol de grife em vários modelos",
+    preco: null, tamanhos: ["Único"]
+  },
+  {
+    id: "chinelo-slide-lacoste", nome: "Chinelo Slide Lacoste", categoria: "Íntimo e Acessórios",
+    descricao: "Slide branco Lacoste, conforto e estilo no pé.",
+    imagem: "img/chinelo-slide.jpg", alt: "Chinelo slide branco Lacoste",
+    preco: null, tamanhos: ["39", "40", "41", "42", "43"]
+  }
+
+];
+
+/* ===================== Estado ===================== */
+let categoriaAtiva = "Todas";
+let termoBusca = "";
+const tamanhoEscolhido = {};   // id do produto -> tamanho
+const sacola = [];             // {id, tamanho, qtd}
+
+const grid = document.getElementById("productGrid");
+const drawer = document.getElementById("drawer");
+const overlay = document.getElementById("overlay");
+const drawerItems = document.getElementById("drawerItems");
+const bagCount = document.getElementById("bagCount");
+const drawerSub = document.getElementById("drawerSub");
+const btnCheckout = document.getElementById("btnCheckout");
+const toast = document.getElementById("toast");
+
+const ICON_BAG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 8h13l-1.1 12.2a1.8 1.8 0 0 1-1.8 1.6H8.4a1.8 1.8 0 0 1-1.8-1.6L5.5 8Z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg>';
+const ICON_WA = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35ZM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 1 1 8.38 4.63Zm0-21.62A11.8 11.8 0 0 0 2.1 17.9L.66 23.2l5.43-1.42a11.82 11.82 0 0 0 5.96 1.52h.01A11.8 11.8 0 1 0 12.05.18Z"/></svg>';
+
+function formatarPreco(v) {
+  return v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+}
+function normalizar(s) {
+  return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+}
+let toastTimer;
+function mostrarToast(msg) {
+  toast.textContent = msg;
+  toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
+}
+
+/* ===================== Catálogo ===================== */
+function renderCatalogo() {
+  const termo = normalizar(termoBusca.trim());
+  const lista = PRODUTOS.filter(p =>
+    (categoriaAtiva === "Todas" || p.categoria === categoriaAtiva) &&
+    (!termo || normalizar(p.nome + " " + p.categoria + " " + p.descricao).includes(termo))
+  );
+
+  if (!lista.length) {
+    grid.innerHTML = '<div class="empty"><b>Nenhuma peça encontrada</b>Tente outro nome ou limpe o filtro — ou chama a loja no WhatsApp que a gente procura pra você.</div>';
+    return;
+  }
+
+  grid.innerHTML = lista.map(p => {
+    const sel = tamanhoEscolhido[p.id] || "M";
+    const precoHtml = (p.preco === null || p.preco === undefined)
+      ? 'Consultar preço<small>Valor e disponibilidade no WhatsApp</small>'
+      : formatarPreco(p.preco) + '<small>Confirme disponibilidade no WhatsApp</small>';
+    const tamanhos = p.tamanhos.map(t =>
+      `<button type="button" class="size-btn${t === sel ? " selected" : ""}" data-size="${t}" data-id="${p.id}" aria-pressed="${t === sel}" aria-label="Tamanho ${t} — ${p.nome}">${t}</button>`
+    ).join("");
+    return `
+    <article class="card">
+      <div class="card-media">
+        <img src="${p.imagem}" alt="${p.alt}" loading="lazy">
+        <span class="card-tag">${p.categoria}</span>
+      </div>
+      <div class="card-body">
+        <span class="card-cat">${p.categoria}</span>
+        <h3>${p.nome}</h3>
+        <p class="card-desc">${p.descricao}</p>
+        <div class="card-price">${precoHtml}</div>
+        <div class="sizes" role="group" aria-label="Escolha o tamanho de ${p.nome}">${tamanhos}</div>
+        <div class="card-actions">
+          <button type="button" class="btn-add" data-add="${p.id}">${ICON_BAG} Adicionar à sacola</button>
+          <button type="button" class="btn-wa" data-wa="${p.id}" aria-label="Pedir ${p.nome} direto no WhatsApp" title="Pedir no WhatsApp">${ICON_WA}</button>
+        </div>
+      </div>
+    </article>`;
+  }).join("");
+}
+
+function aplicarCategoria(cat, rolar) {
+  categoriaAtiva = cat;
+  document.querySelectorAll("#chips .chip").forEach(c =>
+    c.classList.toggle("active", c.dataset.cat === cat));
+  renderCatalogo();
+  if (rolar) document.getElementById("catalogo").scrollIntoView({ behavior: "smooth" });
+}
+
+document.getElementById("chips").addEventListener("click", e => {
+  const chip = e.target.closest(".chip");
+  if (chip) aplicarCategoria(chip.dataset.cat, false);
+});
+
+document.querySelectorAll("[data-filter-cat]").forEach(el => {
+  el.addEventListener("click", e => {
+    e.preventDefault();
+    aplicarCategoria(el.dataset.filterCat, true);
+  });
+});
+
+document.getElementById("searchInput").addEventListener("input", e => {
+  termoBusca = e.target.value;
+  renderCatalogo();
+});
+
+document.getElementById("btnSearch").addEventListener("click", () => {
+  document.getElementById("catalogo").scrollIntoView({ behavior: "smooth" });
+  setTimeout(() => document.getElementById("searchInput").focus({ preventScroll: true }), 550);
+});
+
+/* Cliques dentro dos cards (delegação) */
+grid.addEventListener("click", e => {
+  const sizeBtn = e.target.closest(".size-btn");
+  if (sizeBtn) {
+    tamanhoEscolhido[sizeBtn.dataset.id] = sizeBtn.dataset.size;
+    sizeBtn.parentElement.querySelectorAll(".size-btn").forEach(b => {
+      const on = b === sizeBtn;
+      b.classList.toggle("selected", on);
+      b.setAttribute("aria-pressed", on);
+    });
+    return;
+  }
+  const addBtn = e.target.closest("[data-add]");
+  if (addBtn) { adicionarASacola(addBtn.dataset.add, addBtn); return; }
+  const waBtn = e.target.closest("[data-wa]");
+  if (waBtn) { pedirDiretoWhatsApp(waBtn.dataset.wa); }
+});
+
+/* ===================== Sacola ===================== */
+function produtoPorId(id) { return PRODUTOS.find(p => p.id === id); }
+
+function adicionarASacola(id, btn) {
+  const tamanho = tamanhoEscolhido[id] || "M";
+  const existente = sacola.find(i => i.id === id && i.tamanho === tamanho);
+  if (existente) existente.qtd++;
+  else sacola.push({ id, tamanho, qtd: 1 });
+  atualizarSacola();
+  const p = produtoPorId(id);
+  mostrarToast(`${p.nome} (tam. ${tamanho}) entrou na sacola`);
+  if (btn) {
+    const original = btn.innerHTML;
+    btn.classList.add("added");
+    btn.innerHTML = "✓ Adicionado";
+    setTimeout(() => { btn.classList.remove("added"); btn.innerHTML = original; }, 1400);
+  }
+}
+
+function totalItens() { return sacola.reduce((s, i) => s + i.qtd, 0); }
+
+function atualizarSacola() {
+  const total = totalItens();
+  bagCount.textContent = total;
+  bagCount.hidden = total === 0;
+  drawerSub.textContent = total === 0
+    ? "Nenhum item ainda"
+    : total + (total === 1 ? " item na sacola" : " itens na sacola");
+  btnCheckout.disabled = total === 0;
+
+  if (!sacola.length) {
+    drawerItems.innerHTML = `
+      <div class="bag-empty">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 8h13l-1.1 12.2a1.8 1.8 0 0 1-1.8 1.6H8.4a1.8 1.8 0 0 1-1.8-1.6L5.5 8Z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg>
+        <b>Sua sacola está vazia</b>
+        <span>Escolha uma peça no catálogo e adicione aqui.</span>
+      </div>`;
+    return;
+  }
+
+  drawerItems.innerHTML = sacola.map((item, idx) => {
+    const p = produtoPorId(item.id);
+    return `
+    <div class="bag-item">
+      <img src="${p.imagem}" alt="${p.alt}">
+      <div>
+        <b>${p.nome}</b>
+        <div class="meta">Tamanho ${item.tamanho} • ${p.categoria} • ${p.preco == null ? "Consultar preço" : formatarPreco(p.preco)}</div>
+        <div class="qty-row">
+          <span class="qty" aria-label="Quantidade de ${p.nome}">
+            <button type="button" data-dec="${idx}" aria-label="Diminuir quantidade">−</button>
+            <output aria-live="polite">${item.qtd}</output>
+            <button type="button" data-inc="${idx}" aria-label="Aumentar quantidade">+</button>
+          </span>
+          <button type="button" class="remove-btn" data-remove="${idx}" aria-label="Remover ${p.nome} da sacola">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3m-8 0 1 13h8l1-13"/></svg>
+            Remover
+          </button>
+        </div>
+      </div>
+    </div>`;
+  }).join("");
+}
+
+drawerItems.addEventListener("click", e => {
+  const inc = e.target.closest("[data-inc]");
+  const dec = e.target.closest("[data-dec]");
+  const rem = e.target.closest("[data-remove]");
+  if (inc) sacola[+inc.dataset.inc].qtd++;
+  else if (dec) {
+    const i = +dec.dataset.dec;
+    sacola[i].qtd--;
+    if (sacola[i].qtd <= 0) sacola.splice(i, 1);
+  }
+  else if (rem) sacola.splice(+rem.dataset.remove, 1);
+  else return;
+  atualizarSacola();
+});
+
+/* Drawer abrir/fechar */
+function abrirSacola() {
+  drawer.classList.add("open");
+  overlay.classList.add("open");
+  drawer.setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+  document.getElementById("btnCloseDrawer").focus();
+}
+function fecharSacola() {
+  drawer.classList.remove("open");
+  overlay.classList.remove("open");
+  drawer.setAttribute("aria-hidden", "true");
+  document.body.style.overflow = "";
+}
+document.getElementById("btnBag").addEventListener("click", abrirSacola);
+document.getElementById("btnCloseDrawer").addEventListener("click", fecharSacola);
+document.getElementById("btnKeepShopping").addEventListener("click", fecharSacola);
+overlay.addEventListener("click", fecharSacola);
+document.addEventListener("keydown", e => { if (e.key === "Escape") fecharSacola(); });
+
+/* ===================== WhatsApp ===================== */
+function abrirWhatsApp(mensagem) {
+  window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(mensagem), "_blank", "noopener");
+}
+
+function pedirDiretoWhatsApp(id) {
+  const p = produtoPorId(id);
+  const tamanho = tamanhoEscolhido[id] || "M";
+  abrirWhatsApp(
+    `Olá, RM Multimarcas! Vim pelo site e quero esta peça:\n\n` +
+    `• ${p.nome} — tamanho ${tamanho}\n\n` +
+    `Pode me passar o preço e a disponibilidade?`
+  );
+}
+
+btnCheckout.addEventListener("click", () => {
+  if (!sacola.length) return;
+  const linhas = sacola.map(item => {
+    const p = produtoPorId(item.id);
+    const preco = p.preco == null ? "consultar preço" : formatarPreco(p.preco);
+    return `• ${item.qtd}x ${p.nome} — tamanho ${item.tamanho} (${preco})`;
+  });
+  abrirWhatsApp(
+    `Olá, RM Multimarcas! Vim pelo site e montei minha sacola:\n\n` +
+    linhas.join("\n") +
+    `\n\nSei que o frete é fixo de R$ 20 para todo o Brasil. Pode me confirmar preço e disponibilidade? Obrigado!`
+  );
+});
+
+/* ===================== Menu mobile / ano ===================== */
+const btnMenu = document.getElementById("btnMenu");
+const mobileNav = document.getElementById("mobileNav");
+btnMenu.addEventListener("click", () => {
+  const aberto = mobileNav.classList.toggle("open");
+  btnMenu.setAttribute("aria-expanded", aberto);
+});
+mobileNav.querySelectorAll("a").forEach(a =>
+  a.addEventListener("click", () => {
+    mobileNav.classList.remove("open");
+    btnMenu.setAttribute("aria-expanded", "false");
+  }));
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+
+/* ===================== Animações ===================== */
+const reduzMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const observador = new IntersectionObserver(entradas => {
+  entradas.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add("visible"); observador.unobserve(e.target); }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll(".reveal").forEach(el => {
+  if (reduzMovimento) el.classList.add("visible"); else observador.observe(el);
+});
+
+function animarContador(el) {
+  const alvo = +el.dataset.target, prefixo = el.dataset.prefix || "", sufixo = el.dataset.suffix || "";
+  if (reduzMovimento) { el.textContent = prefixo + alvo + sufixo; return; }
+  const inicio = performance.now(), duracao = 1600;
+  (function passo(agora) {
+    const t = Math.min((agora - inicio) / duracao, 1);
+    const valor = Math.round(alvo * (1 - Math.pow(1 - t, 3)));
+    el.textContent = prefixo + valor + sufixo;
+    if (t < 1) requestAnimationFrame(passo);
+  })(inicio);
+}
+const observadorContador = new IntersectionObserver(entradas => {
+  entradas.forEach(e => {
+    if (e.isIntersecting) { animarContador(e.target); observadorContador.unobserve(e.target); }
+  });
+}, { threshold: 0.4 });
+document.querySelectorAll(".counter").forEach(el => observadorContador.observe(el));
+
+/* Carrossel do hero */
+(function () {
+  const slides = document.querySelectorAll("#heroCarousel .hero-slide");
+  const dotsBox = document.querySelector("#heroCarousel .hero-dots");
+  if (!slides.length || !dotsBox) return;
+  let atual = 0, timer = null;
+  slides.forEach((_, i) => {
+    const d = document.createElement("button");
+    d.type = "button";
+    d.setAttribute("aria-label", "Mostrar foto " + (i + 1) + " em destaque");
+    if (i === 0) d.classList.add("active");
+    d.addEventListener("click", () => { mostrar(i); reiniciar(); });
+    dotsBox.appendChild(d);
+  });
+  const dots = dotsBox.querySelectorAll("button");
+  function mostrar(i) {
+    slides[atual].classList.remove("active"); dots[atual].classList.remove("active");
+    atual = i;
+    slides[atual].classList.add("active"); dots[atual].classList.add("active");
+  }
+  function reiniciar() {
+    if (reduzMovimento) return;
+    clearInterval(timer);
+    timer = setInterval(() => mostrar((atual + 1) % slides.length), 4200);
+  }
+  reiniciar();
+})();
+
+renderCatalogo();
+atualizarSacola();
+</script>
 </body>
 </html>
