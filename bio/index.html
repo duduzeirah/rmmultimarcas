@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RM Multimarcas — Links | Moda Masculina em Varjão-GO</title>
+<meta name="description" content="Links oficiais da RM Multimarcas: grupo exclusivo no WhatsApp, atendimento da loja, site, localização em Varjão-GO e Instagram. Moda masculina com envios para todo o Brasil.">
+<link rel="icon" type="image/png" href="../img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#b08d4f;
+  --gold-dark:#8f6f35;
+  --gold-soft:#e8dcc3;
+  --gold-pale:#f6efe0;
+  --cream:#fbf8f1;
+  --paper:#fffdf8;
+  --white:#ffffff;
+  --ink:#211c14;
+  --muted:#7d7361;
+  --line:#e7ddc9;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Manrope",system-ui,-apple-system,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  font-size:16px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold-dark);outline-offset:3px}
+
+.topbar{
+  background:var(--ink);
+  color:var(--gold-pale);
+  text-align:center;
+  font-size:.78rem;
+  font-weight:600;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  padding:.65rem 1rem;
+}
+.topbar strong{color:var(--white);font-weight:700}
+
+.wrap{
+  max-width:520px;
+  margin:0 auto;
+  padding:2.6rem 1.25rem 2.2rem;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+}
+
+.logo{width:150px;height:auto;object-fit:contain;margin-bottom:1.1rem}
+.eyebrow{
+  font-size:.72rem;font-weight:700;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--gold-dark);
+  margin-bottom:.55rem;
+}
+h1{
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-weight:600;
+  font-size:2.9rem;
+  line-height:1.08;
+  letter-spacing:.01em;
+}
+.intro{
+  color:var(--muted);
+  font-size:1rem;
+  max-width:40ch;
+  margin-top:.8rem;
+}
+.rule{
+  width:56px;height:1px;background:var(--gold);
+  margin:1.6rem 0;
+  position:relative;
+}
+.rule::after{
+  content:"";position:absolute;left:50%;top:50%;
+  width:7px;height:7px;background:var(--gold);
+  transform:translate(-50%,-50%) rotate(45deg);
+}
+
+.photo-frame{
+  width:100%;
+  background:var(--gold-pale);
+  border:1px solid var(--line);
+  border-radius:4px;
+  padding:.65rem .65rem 0;
+}
+.photo-frame img{
+  width:100%;
+  height:440px;
+  object-fit:contain;
+  background:var(--gold-pale);
+  border-radius:2px;
+}
+.photo-caption{
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-style:italic;
+  font-size:1.12rem;
+  color:var(--gold-dark);
+  padding:.7rem .5rem .85rem;
+}
+
+.badges{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:.55rem;
+  margin:1.5rem 0 .4rem;
+}
+.badge{
+  font-size:.8rem;font-weight:700;letter-spacing:.04em;
+  color:var(--gold-dark);
+  background:var(--gold-pale);
+  border:1px solid var(--gold-soft);
+  border-radius:3px;
+  padding:.42rem .8rem;
+}
+
+.links{
+  width:100%;
+  display:flex;flex-direction:column;gap:.85rem;
+  margin-top:1.6rem;
+}
+.btn{
+  display:flex;align-items:center;gap:1rem;
+  width:100%;
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:4px;
+  padding:1.05rem 1.2rem;
+  text-align:left;
+  transition:border-color .25s ease,background .25s ease,transform .25s ease;
+}
+.btn:hover{border-color:var(--gold);background:var(--white);transform:translateY(-2px)}
+.btn .icon{
+  flex:0 0 auto;
+  width:44px;height:44px;
+  display:flex;align-items:center;justify-content:center;
+  border:1px solid var(--gold-soft);
+  border-radius:50%;
+  color:var(--gold-dark);
+  background:var(--gold-pale);
+}
+.btn .icon svg{width:21px;height:21px}
+.btn .txt{flex:1;min-width:0}
+.btn .title{display:block;font-weight:700;font-size:1.02rem;line-height:1.35}
+.btn .sub{display:block;color:var(--muted);font-size:.88rem;line-height:1.45;margin-top:.1rem}
+.btn .arrow{flex:0 0 auto;color:var(--gold);font-size:1.15rem;line-height:1}
+
+.btn.primary{
+  background:var(--ink);
+  border-color:var(--ink);
+  color:var(--gold-pale);
+}
+.btn.primary:hover{background:#2e2719;border-color:#2e2719}
+.btn.primary .icon{background:transparent;border-color:var(--gold);color:var(--gold-soft)}
+.btn.primary .sub{color:var(--gold-soft)}
+.btn.primary .arrow{color:var(--gold-soft)}
+.tag{
+  display:inline-block;
+  font-size:.66rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--ink);background:var(--gold-soft);
+  border-radius:2px;padding:.14rem .5rem;margin-left:.5rem;
+  vertical-align:middle;
+}
+
+footer{
+  margin-top:2.6rem;
+  padding-top:1.6rem;
+  border-top:1px solid var(--line);
+  width:100%;
+  color:var(--muted);
+  font-size:.88rem;
+}
+footer .name{
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:1.25rem;font-weight:600;color:var(--ink);
+  letter-spacing:.06em;
+  margin-bottom:.25rem;
+}
+
+.reveal{opacity:0;transform:translateY(14px);animation:rise .7s ease forwards}
+.d1{animation-delay:.08s}.d2{animation-delay:.16s}.d3{animation-delay:.24s}
+.d4{animation-delay:.32s}.d5{animation-delay:.4s}.d6{animation-delay:.48s}
+@keyframes rise{to{opacity:1;transform:none}}
+
+@media (max-width:480px){
+  .wrap{padding:2rem 1rem 1.8rem}
+  h1{font-size:2.45rem}
+  .logo{width:128px}
+  .photo-frame img{height:380px}
+  .btn{padding:.95rem 1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;animation:none}
+  .btn{transition:none}
+  .btn:hover{transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar"><strong>+10 mil peças vendidas</strong> &nbsp;•&nbsp; Frete fixo de <strong>R$ 20</strong> para todo o Brasil</div>
+
+<main class="wrap">
+
+  <img class="logo reveal" src="../img/logo.png" alt="Logotipo da RM Multimarcas">
+
+  <p class="eyebrow reveal d1">Moda masculina &nbsp;•&nbsp; Varjão-GO</p>
+  <h1 class="reveal d1">RM Multimarcas</h1>
+  <p class="intro reveal d2">Grifes, camisas raras e conjuntos selecionados peça a peça. Loja física em Varjão-GO, com envios para todo o Brasil.</p>
+
+  <div class="rule reveal d2" aria-hidden="true"></div>
+
+  <figure class="photo-frame reveal d3">
+    <img src="../img/proprietario-avo.jpg" alt="Rodrigo Moreira, proprietário da RM Multimarcas, abraçado com sua avó dentro da loja">
+    <figcaption class="photo-caption">Rodrigo e sua avó — o apoio por trás do sonho.</figcaption>
+  </figure>
+
+  <div class="badges reveal d3">
+    <span class="badge">+10 mil peças vendidas</span>
+    <span class="badge">Frete fixo de R$ 20 para todo o Brasil</span>
+  </div>
+
+  <nav class="links" aria-label="Links oficiais da RM Multimarcas">
+
+    <a class="btn primary reveal d4" href="https://chat.whatsapp.com/JwpHIUYWMPPHNT7A1hR6hX?s=cl&amp;p=i&amp;iam=2" target="_blank" rel="noopener" aria-label="Entrar no grupo exclusivo da RM Multimarcas no WhatsApp">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+      </span>
+      <span class="txt">
+        <span class="title">Grupo exclusivo no WhatsApp <span class="tag">Novidades</span></span>
+        <span class="sub">Lançamentos e peças raras em primeira mão, direto no seu celular.</span>
+      </span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+
+    <a class="btn reveal d4" href="https://wa.me/5562992954962?text=Ol%C3%A1!%20Vim%20pelo%20Instagram%20da%20RM%20Multimarcas%20e%20quero%20saber%20mais%20sobre%20as%20pe%C3%A7as." target="_blank" rel="noopener" aria-label="Falar com a loja RM Multimarcas no WhatsApp">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg>
+      </span>
+      <span class="txt">
+        <span class="title">Falar com a loja no WhatsApp</span>
+        <span class="sub">Atendimento direto com a loja: preço, tamanho e disponibilidade.</span>
+      </span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+
+    <a class="btn reveal d5" href="../" aria-label="Ver o site da loja RM Multimarcas">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>
+      </span>
+      <span class="txt">
+        <span class="title">Ver o site da loja</span>
+        <span class="sub">Catálogo completo: escolha as peças e monte a sua sacola.</span>
+      </span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+
+    <a class="btn reveal d5" href="https://www.google.com/maps/search/?api=1&amp;query=RM+Multimarcas+Varj%C3%A3o+GO" target="_blank" rel="noopener" aria-label="Ver a localização da loja RM Multimarcas em Varjão-GO no Google Maps">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      </span>
+      <span class="txt">
+        <span class="title">Localização da loja</span>
+        <span class="sub">Loja física em Varjão-GO. Toque para abrir no mapa.</span>
+      </span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+
+    <a class="btn reveal d6" href="https://www.instagram.com/rstorem.vj/" target="_blank" rel="noopener" aria-label="Seguir a RM Multimarcas no Instagram, arroba rstorem.vj">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor" stroke="none"/></svg>
+      </span>
+      <span class="txt">
+        <span class="title">Instagram da loja</span>
+        <span class="sub">@rstorem.vj — novidades, provadores e camisas raras.</span>
+      </span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+
+  </nav>
+
+  <footer class="reveal d6">
+    <p class="name">RM MULTIMARCAS</p>
+    <p>Varjão-GO &nbsp;•&nbsp; Envios para todo o Brasil</p>
+    <p>Estilo, qualidade e confiança.</p>
+  </footer>
+
+</main>
+
+</body>
+</html>
